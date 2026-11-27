@@ -9,9 +9,10 @@
   "email": "info@brisecom.org",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "40 Calle Colon, 1st floor, unit 1",
+    "streetAddress": "Calle Colón, 40, 1º, 1ª",
     "postalCode": "46004",
-    "addressLocality": "Valencia",
+    "addressLocality": "València",
+    "addressRegion": "Comunitat Valenciana",
     "addressCountry": "ES"
   },
   "founder": {
@@ -23,11 +24,20 @@
     }
   ],
   "knowsAbout": [
-    "software architecture",
-    "security audits",
-    "ethical AI",
+    "AI Act",
+    "AI assurance",
+    "ENS",
     "EU AI Act",
-    "ENS"
+    "NIS2",
+    "digital sovereignty",
+    "ethical AI",
+    "homomorphic encryption",
+    "human-AI collaboration",
+    "open science",
+    "privacy-preserving computation",
+    "reproducibility",
+    "security audits",
+    "software architecture"
   ],
   "sameAs": [
     "https://laia.brisecom.org/",
@@ -35,5 +45,29 @@
     "https://github.com/javi-jimenez"
   ],
   "version": "1.0",
-  "dateModified": "2026-11-19"
+  "dateModified": "2026-11-27",
+  "telephone": "+34644828771",
+  "areaServed": "EU",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "PIC",
+      "value": "866059651"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "OID",
+      "value": "E10363405"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "VAT",
+      "value": "ESB23980998"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "UNGM",
+      "value": "1198769"
+    }
+  ]
 }
