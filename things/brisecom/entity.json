@@ -69,5 +69,20 @@
       "propertyID": "UNGM",
       "value": "1198769"
     }
+  ],
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "contactType": "customer support",
+      "telephone": "+34644828771",
+      "email": "info@brisecom.org",
+      "availableLanguage": [
+        "es",
+        "en",
+        "ca"
+      ],
+      "areaServed": "EU",
+      "description": "Phone and WhatsApp. WhatsApp is accepted on this number."
+    }
   ]
 }
