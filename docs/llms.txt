@@ -11,7 +11,7 @@ scrape the HTML.
 - Datasets per thing: organization, people, services, promotions, sites
 - Format: JSON, `@context: https://schema.org`
 - License: CC BY-NC-SA 4.0
-- Last modified: 2026-11-19
+- Last modified: 2026-12-07
 
 ## How to query
 

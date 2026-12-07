@@ -4,7 +4,7 @@
   "name": "BRISECOM sites",
   "description": "Registry of the websites operated by or for BRISECOM SL.",
   "version": "1.0",
-  "dateModified": "2026-11-19",
+  "dateModified": "2026-12-07",
   "itemListElement": [
     {
       "@type": "WebSite",
@@ -23,15 +23,6 @@
       "tech": "Hugo",
       "public": true,
       "codeRepository": "https://github.com/javi-jimenez/laia.brisecom.org"
-    },
-    {
-      "@type": "WebSite",
-      "name": "BRISECOM Journal",
-      "url": "https://blog.brisecom.org/",
-      "purpose": "Long-form articles and readable versions of the whitepapers",
-      "tech": "Hugo",
-      "public": true,
-      "codeRepository": "https://github.com/javi-jimenez/blog.brisecom.org"
     },
     {
       "@type": "WebSite",
