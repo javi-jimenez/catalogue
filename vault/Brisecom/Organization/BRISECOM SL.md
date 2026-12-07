@@ -6,9 +6,9 @@ legal_name: "BRISECOM SOCIEDAD DE RESPONSABILIDAD LIMITADA"
 vat: "ESB23980998"
 email: "info@brisecom.org"
 url: "https://brisecom.org"
-city: "Valencia"
+city: "València"
 country: "ES"
-address: "40 Calle Colon, 1st floor, unit 1"
+address: "Calle Colón, 40, 1º, 1ª"
 postal_code: "46004"
 ---
 
