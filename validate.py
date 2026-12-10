@@ -127,9 +127,13 @@ def check_thing(slug: str, folder: Path) -> dict:
     # documento huérfano y una cifra de cobertura falsa. Se comprueba aquí.
     if "knowledge.json" in listed:
         kn = load(folder / "knowledge.json")
-        sectores = {s.get("id") for s in kn.get("sectors") or []}
+        lista_sectores = kn.get("sectors") or []
+        sectores = {s.get("id") for s in lista_sectores}
         if not sectores:
             fail(f"{slug}/knowledge.json: sin lista de sectors")
+        for s in lista_sectores:
+            if not s.get("emoji"):
+                fail(f"{slug}/knowledge.json: el sector '{s.get('id')}' no tiene emoji")
         vistos: set[str] = set()
         for item in kn.get("itemListElement") or []:
             ident = item.get("identifier")

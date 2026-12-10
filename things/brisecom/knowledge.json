@@ -14,56 +14,67 @@
   "sectors": [
     {
       "id": "health-pharma",
+      "emoji": "🏥",
       "name": "Health and pharmaceuticals",
       "angle": "Clinical evidence, triage of data, AI Act classification."
     },
     {
       "id": "mobility-transport",
+      "emoji": "🚚",
       "name": "Mobility, transport and automotive",
       "angle": "Logistics, routing and safety cases that hold up."
     },
     {
       "id": "robotics",
+      "emoji": "🤖",
       "name": "Robotics",
       "angle": "Perception, control and verifiable behaviour."
     },
     {
       "id": "manufacturing-construction",
+      "emoji": "🏭",
       "name": "Manufacturing, engineering and construction",
       "angle": "Process, quality and predictive maintenance."
     },
     {
       "id": "climate-environment",
+      "emoji": "🌍",
       "name": "Climate and environment",
       "angle": "Measurement, modelling and real impact."
     },
     {
       "id": "energy",
+      "emoji": "⚡",
       "name": "Energy",
       "angle": "Demand, grid and the sovereignty of the data."
     },
     {
       "id": "agri-food",
+      "emoji": "🌾",
       "name": "Agri-food",
       "angle": "Yield, traceability and risk."
     },
     {
       "id": "defence-security-space",
+      "emoji": "🛡️",
       "name": "Defence, security and space",
       "angle": "Resilience, threat intelligence, sovereign architecture."
     },
     {
       "id": "electronic-communications",
+      "emoji": "📡",
       "name": "Electronic communications",
       "angle": "Networks, spectrum and compliance."
     },
     {
       "id": "cultural-creative-media",
+      "emoji": "🎭",
       "name": "Cultural, creative and media",
       "angle": "Archives, authorship and synthetic media."
     },
     {
       "id": "public-sector",
+      "emoji": "🏛️",
       "name": "Public sector",
       "angle": "AI-first procurement, transparency and auditing."
     }
