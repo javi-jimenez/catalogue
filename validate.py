@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 THINGS = ROOT / "things"
-DATASETS = ["entity", "people", "services", "promotions", "sites"]
+DATASETS = ["entity", "people", "services", "promotions", "sites", "knowledge"]
 KINDS = {"Organization", "Person", "Project", "Corporation", "NGO", "LocalBusiness"}
 
 errors: list[str] = []
@@ -121,6 +121,49 @@ def check_thing(slug: str, folder: Path) -> dict:
             fail(f"{slug}/promotions.json: '{promo.get('identifier')}' sin validUntil")
         if not promo.get("appliesTo"):
             fail(f"{slug}/promotions.json: '{promo.get('identifier')}' sin appliesTo")
+
+    # --- knowledge.json: el mapa del conocimiento -------------------------
+    # Una errata en un id de sector no rompe nada al renderizar, pero deja un
+    # documento huérfano y una cifra de cobertura falsa. Se comprueba aquí.
+    if "knowledge.json" in listed:
+        kn = load(folder / "knowledge.json")
+        sectores = {s.get("id") for s in kn.get("sectors") or []}
+        if not sectores:
+            fail(f"{slug}/knowledge.json: sin lista de sectors")
+        vistos: set[str] = set()
+        for item in kn.get("itemListElement") or []:
+            ident = item.get("identifier")
+            if not ident:
+                fail(f"{slug}/knowledge.json: elemento sin identifier")
+                continue
+            if ident in vistos:
+                fail(f"{slug}/knowledge.json: identifier duplicado '{ident}'")
+            vistos.add(ident)
+            if not item.get("name"):
+                fail(f"{slug}/knowledge.json: '{ident}' sin name")
+            if item.get("kind") not in {"whitepaper", "article"}:
+                fail(f"{slug}/knowledge.json: '{ident}' con kind raro")
+            if item.get("kind") == "whitepaper" and not item.get("doi"):
+                fail(f"{slug}/knowledge.json: el whitepaper '{ident}' no tiene doi")
+            if item.get("kind") == "article" and item.get("demonstrable"):
+                fail(f"{slug}/knowledge.json: un artículo no es demostrable ('{ident}')")
+            for sid in item.get("sectors") or []:
+                if sid not in sectores:
+                    fail(f"{slug}/knowledge.json: '{ident}' cita el sector '{sid}', que no existe")
+            if item.get("scope") not in {"sector", "horizontal", "business", "research"}:
+                fail(f"{slug}/knowledge.json: '{ident}' sin scope válido")
+            if item.get("scope") == "sector" and not item.get("sectors"):
+                fail(f"{slug}/knowledge.json: '{ident}' es de sector y no dice cuál")
+            if item.get("scope") in {"business", "research"} and item.get("sectors"):
+                fail(
+                    f"{slug}/knowledge.json: '{ident}' tiene scope "
+                    f"'{item.get('scope')}' y además sectores; elige uno"
+                )
+        for cob in kn.get("coverage") or []:
+            if cob.get("sector") not in sectores:
+                fail(f"{slug}/knowledge.json: cobertura de un sector inexistente")
+            if cob.get("strength") not in {"strong", "partial", "method", "gap"}:
+                fail(f"{slug}/knowledge.json: strength raro en {cob.get('sector')}")
 
     return {"slug": slug, "org": org, "services": len(services), "people": len(people),
             "datasets": len(listed)}

@@ -9,7 +9,7 @@
   },
   "url": "things/brisecom/",
   "version": "1.0",
-  "dateModified": "2026-11-19",
+  "dateModified": "2026-12-10",
   "dataset": [
     {
       "@type": "Dataset",
@@ -39,6 +39,12 @@
       "@type": "Dataset",
       "name": "sites",
       "url": "sites.json",
+      "encodingFormat": "application/json"
+    },
+    {
+      "@type": "Dataset",
+      "name": "knowledge",
+      "url": "knowledge.json",
       "encodingFormat": "application/json"
     }
   ],

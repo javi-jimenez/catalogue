@@ -1,0 +1,1285 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "@id": "https://brisecom.org/#knowledge",
+  "name": "BRISECOM knowledge map",
+  "description": "What BRISECOM can demonstrate, mapped to the eleven doors of /services/#sectors-title. Whitepapers are primary evidence (DOI, PDF, seal); articles explain them. A sector with no whitepaper is marked as a gap, not filled with adjectives.",
+  "version": "1.0",
+  "dateModified": "2026-12-10",
+  "source": {
+    "sectors": "https://brisecom.org/services/#sectors-title",
+    "whitepapers": "https://github.com/javi-jimenez/laia/tree/main/whitepapers",
+    "articles": "https://jimenezgomez.org/blog/"
+  },
+  "sectors": [
+    {
+      "id": "health-pharma",
+      "name": "Health and pharmaceuticals",
+      "angle": "Clinical evidence, triage of data, AI Act classification."
+    },
+    {
+      "id": "mobility-transport",
+      "name": "Mobility, transport and automotive",
+      "angle": "Logistics, routing and safety cases that hold up."
+    },
+    {
+      "id": "robotics",
+      "name": "Robotics",
+      "angle": "Perception, control and verifiable behaviour."
+    },
+    {
+      "id": "manufacturing-construction",
+      "name": "Manufacturing, engineering and construction",
+      "angle": "Process, quality and predictive maintenance."
+    },
+    {
+      "id": "climate-environment",
+      "name": "Climate and environment",
+      "angle": "Measurement, modelling and real impact."
+    },
+    {
+      "id": "energy",
+      "name": "Energy",
+      "angle": "Demand, grid and the sovereignty of the data."
+    },
+    {
+      "id": "agri-food",
+      "name": "Agri-food",
+      "angle": "Yield, traceability and risk."
+    },
+    {
+      "id": "defence-security-space",
+      "name": "Defence, security and space",
+      "angle": "Resilience, threat intelligence, sovereign architecture."
+    },
+    {
+      "id": "electronic-communications",
+      "name": "Electronic communications",
+      "angle": "Networks, spectrum and compliance."
+    },
+    {
+      "id": "cultural-creative-media",
+      "name": "Cultural, creative and media",
+      "angle": "Archives, authorship and synthetic media."
+    },
+    {
+      "id": "public-sector",
+      "name": "Public sector",
+      "angle": "AI-first procurement, transparency and auditing."
+    }
+  ],
+  "coverage": [
+    {
+      "sector": "health-pharma",
+      "name": "Health and pharmaceuticals",
+      "whitepapers": 1,
+      "support": 0,
+      "articles": 1,
+      "strength": "partial",
+      "note": "El vínculo es de método: la agregación cifrada sirve para datos clínicos que no se pueden exponer, pero no hay todavía un caso sanitario publicado.",
+      "whitepaperIds": [
+        "encrypted-audit-aggregation"
+      ],
+      "supportIds": []
+    },
+    {
+      "sector": "mobility-transport",
+      "name": "Mobility, transport and automotive",
+      "whitepapers": 2,
+      "support": 0,
+      "articles": 2,
+      "strength": "strong",
+      "note": null,
+      "whitepaperIds": [
+        "arteries-of-the-earth-chokepoints",
+        "ceres-local-food-logistics"
+      ],
+      "supportIds": []
+    },
+    {
+      "sector": "robotics",
+      "name": "Robotics",
+      "whitepapers": 1,
+      "support": 1,
+      "articles": 1,
+      "strength": "partial",
+      "note": "No hay un whitepaper de robótica. Hay la parte que la robótica necesita y casi nadie demuestra: validación formal del comportamiento. Se presenta como método aplicable, no como caso de robot.",
+      "whitepaperIds": [
+        "ethical-ai-ballistic-validation"
+      ],
+      "supportIds": [
+        "formal-methods-vs-machine-learning"
+      ]
+    },
+    {
+      "sector": "manufacturing-construction",
+      "name": "Manufacturing, engineering and construction",
+      "whitepapers": 0,
+      "support": 4,
+      "articles": 2,
+      "strength": "method",
+      "note": null,
+      "whitepaperIds": [],
+      "supportIds": [
+        "formal-methods-vs-machine-learning",
+        "clean-software-clean-work-dependency",
+        "contract-first-interface-agnostic-design",
+        "sovereign-code-first-infrastructure"
+      ]
+    },
+    {
+      "sector": "climate-environment",
+      "name": "Climate and environment",
+      "whitepapers": 2,
+      "support": 0,
+      "articles": 3,
+      "strength": "strong",
+      "note": null,
+      "whitepaperIds": [
+        "ceres-local-food-logistics",
+        "meteoectasis-impact-induced-assimilation"
+      ],
+      "supportIds": []
+    },
+    {
+      "sector": "energy",
+      "name": "Energy",
+      "whitepapers": 1,
+      "support": 0,
+      "articles": 0,
+      "strength": "partial",
+      "note": "El vínculo es indirecto: el análisis de cuellos de botella trata flujos —también energéticos— pero no hay una pieza específica de red o de demanda. Es el sector más débil del mapa.",
+      "whitepaperIds": [
+        "arteries-of-the-earth-chokepoints"
+      ],
+      "supportIds": []
+    },
+    {
+      "sector": "agri-food",
+      "name": "Agri-food",
+      "whitepapers": 1,
+      "support": 0,
+      "articles": 1,
+      "strength": "partial",
+      "note": null,
+      "whitepaperIds": [
+        "ceres-local-food-logistics"
+      ],
+      "supportIds": []
+    },
+    {
+      "sector": "defence-security-space",
+      "name": "Defence, security and space",
+      "whitepapers": 7,
+      "support": 2,
+      "articles": 7,
+      "strength": "strong",
+      "note": null,
+      "whitepaperIds": [
+        "defence-cheaper-than-attack-cost-accounting",
+        "arteries-of-the-earth-chokepoints",
+        "command-control-information-sovereignty",
+        "ethical-ai-ballistic-validation",
+        "hybrid-intelligence-forensic-audit",
+        "meteoectasis-impact-induced-assimilation",
+        "universal-dns-distributed-systems"
+      ],
+      "supportIds": [
+        "ai-collapse-systemic-risks",
+        "neptuno-trident-three-layers-resilience"
+      ]
+    },
+    {
+      "sector": "electronic-communications",
+      "name": "Electronic communications",
+      "whitepapers": 3,
+      "support": 5,
+      "articles": 12,
+      "strength": "strong",
+      "note": null,
+      "whitepaperIds": [
+        "universal-dns-distributed-systems",
+        "command-control-information-sovereignty",
+        "encrypted-audit-aggregation"
+      ],
+      "supportIds": [
+        "acs-assistant-context-standard",
+        "ai-collapse-systemic-risks",
+        "clean-software-clean-work-dependency",
+        "contract-first-interface-agnostic-design",
+        "sovereign-code-first-infrastructure"
+      ]
+    },
+    {
+      "sector": "cultural-creative-media",
+      "name": "Cultural, creative and media",
+      "whitepapers": 2,
+      "support": 0,
+      "articles": 2,
+      "strength": "strong",
+      "note": "Cubre autoría, archivo y medición de audiencia, no producción de medios a escala.",
+      "whitepaperIds": [
+        "unified-world-architecture-mmorpg",
+        "lux-equation-measurable-return"
+      ],
+      "supportIds": []
+    },
+    {
+      "sector": "public-sector",
+      "name": "Public sector",
+      "whitepapers": 4,
+      "support": 7,
+      "articles": 9,
+      "strength": "strong",
+      "note": null,
+      "whitepaperIds": [
+        "hybrid-intelligence-forensic-audit",
+        "dynamic-equilibrium-beyond-consensus-veto",
+        "encrypted-audit-aggregation",
+        "lux-equation-measurable-return"
+      ],
+      "supportIds": [
+        "acs-assistant-context-standard",
+        "ai-collapse-systemic-risks",
+        "clean-software-clean-work-dependency",
+        "ethics-as-infrastructure-build-conditions",
+        "governance-autonomous-systems-accountability",
+        "operational-algorithmic-ethics",
+        "sovereign-code-first-infrastructure"
+      ]
+    }
+  ],
+  "horizontalKnowledge": [
+    "acs-assistant-context-standard",
+    "ai-collapse-systemic-risks",
+    "clean-software-clean-work-dependency",
+    "collaborative-operational-framework-neptuno-network",
+    "contract-first-interface-agnostic-design",
+    "ethics-as-infrastructure-build-conditions",
+    "formal-methods-vs-machine-learning",
+    "governance-autonomous-systems-accountability",
+    "laia-operational-framework",
+    "neptuno-trident-three-layers-resilience",
+    "operational-algorithmic-ethics",
+    "sovereign-code-first-infrastructure",
+    "2026-04-15-validacion-marco-operativo-laia",
+    "2026-10-16-neptuno-network-collaborative-framework"
+  ],
+  "businessKnowledge": [
+    "brisecom-year-zero-subsistence-threshold",
+    "2026-04-20-brisecom-investigacion-desarrollo-cnae-72-10",
+    "2026-08-05-enterprise-architecture-advisory-services"
+  ],
+  "researchKnowledge": [
+    "freedom-as-absorbing-state-game-theory-of-faith",
+    "2026-10-23-one-year-of-brisecom",
+    "2026-11-02-freedom-as-absorbing-state"
+  ],
+  "itemListElement": [
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "acs-assistant-context-standard",
+      "name": "ACS: An Assistant Context Standard for Persistent, Traceable AI Memory",
+      "datePublished": "2025-12-30",
+      "order": 1,
+      "doi": "10.5281/zenodo.24356455",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/acs-assistant-context-standard.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/acs-assistant-context-standard.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "horizontal",
+      "sectors": [
+        "electronic-communications",
+        "public-sector"
+      ],
+      "demonstrates": "Memoria persistente y trazable para asistentes: qué se guarda como axioma y qué como inferencia, y cómo se audita después."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "ai-collapse-systemic-risks",
+      "name": "AI Collapse: Degradation, Scaling Limits, and Systemic Risks",
+      "datePublished": "2025-12-18",
+      "order": 9,
+      "doi": "10.5281/zenodo.24356477",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/ai-collapse-systemic-risks.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/ai-collapse-systemic-risks.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "horizontal",
+      "sectors": [
+        "electronic-communications",
+        "public-sector",
+        "defence-security-space"
+      ],
+      "demonstrates": "Dónde se rompe un sistema de IA al escalar: límites de datos, degradación y riesgo sistémico con nombre y medida."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "arteries-of-the-earth-chokepoints",
+      "name": "Arteries of the Earth: Chokepoints, Trade Circulation and Why Blocking Them Is Self-Harming",
+      "datePublished": "2026-10-23",
+      "order": 18,
+      "doi": "10.5281/zenodo.24356506",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/arteries-of-the-earth-chokepoints.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/arteries-of-the-earth-chokepoints.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "sector",
+      "sectors": [
+        "mobility-transport",
+        "defence-security-space",
+        "energy"
+      ],
+      "demonstrates": "Un cuello de botella logístico se analiza como grafo: quién lo bloquea paga más que quien lo sufre."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "brisecom-year-zero-subsistence-threshold",
+      "name": "Year Zero: What a Company With Large Ambitions Actually Costs to Keep Alive",
+      "datePublished": "2026-10-23",
+      "order": 14,
+      "doi": "10.5281/zenodo.24356491",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/brisecom-year-zero-subsistence-threshold.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/brisecom-year-zero-subsistence-threshold.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "business",
+      "sectors": [],
+      "demonstrates": "Cuánto cuesta de verdad mantener viva una empresa con ambiciones grandes, sin redondear."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "ceres-local-food-logistics",
+      "name": "CERES: Last-Mile Food Logistics Without a Platform — Surplus from the Field, Carried by Young Self-Employed Couriers",
+      "datePublished": "2026-11-27",
+      "order": 26,
+      "doi": "10.5281/zenodo.24583114",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/ceres-local-food-logistics.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/ceres-local-food-logistics.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "sector",
+      "sectors": [
+        "agri-food",
+        "mobility-transport",
+        "climate-environment"
+      ],
+      "demonstrates": "Reparto de excedente del campo sin plataforma, sin comisión y sin algoritmo: diseño de piloto y coste por entrega."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "clean-software-clean-work-dependency",
+      "name": "Clean Software, Clean Work: Unnecessary Dependency as a Single Problem in Two Layers",
+      "datePublished": "2026-10-23",
+      "order": 15,
+      "doi": "10.5281/zenodo.24356497",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/clean-software-clean-work-dependency.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/clean-software-clean-work-dependency.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "horizontal",
+      "sectors": [
+        "electronic-communications",
+        "manufacturing-construction",
+        "public-sector"
+      ],
+      "demonstrates": "La dependencia innecesaria es un solo problema en dos capas: el software y el trabajo."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "collaborative-operational-framework-neptuno-network",
+      "name": "Collaborative Operational Framework: Human-AI Synergy Across the Neptuno Network",
+      "datePublished": "2026-10-16",
+      "order": 12,
+      "doi": "10.5281/zenodo.24356486",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/collaborative-operational-framework-neptuno-network.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/collaborative-operational-framework-neptuno-network.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "horizontal",
+      "sectors": [],
+      "demonstrates": "Cómo repartir trabajo entre humanos y máquinas sin que uno sustituya al otro: contrato, rol dual y reciprocidad."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "command-control-information-sovereignty",
+      "name": "Command & Control as Information Sovereignty: Reclaiming the C2 Acronym",
+      "datePublished": "2026-03-01",
+      "order": 11,
+      "doi": "10.5281/zenodo.24356484",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/command-control-information-sovereignty.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/command-control-information-sovereignty.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "sector",
+      "sectors": [
+        "defence-security-space",
+        "electronic-communications"
+      ],
+      "demonstrates": "C2 no es un videojuego: es soberanía de la información, y se puede definir sin ambigüedad."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "contract-first-interface-agnostic-design",
+      "name": "Contract-First, Interface-Agnostic Design: The Operation as the Unit of Software Architecture",
+      "datePublished": "2026-10-23",
+      "order": 20,
+      "doi": "10.5281/zenodo.24356510",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/contract-first-interface-agnostic-design.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/contract-first-interface-agnostic-design.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "horizontal",
+      "sectors": [
+        "electronic-communications",
+        "manufacturing-construction"
+      ],
+      "demonstrates": "La operación, no la interfaz, es la unidad de arquitectura: se puede demostrar con contratos."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "defence-cheaper-than-attack-cost-accounting",
+      "name": "Defence Is Cheaper Than Attack: A Cost Accounting of Offensive Versus Defensive Posture",
+      "datePublished": "2026-10-23",
+      "order": 17,
+      "doi": "10.5281/zenodo.24356502",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/defence-cheaper-than-attack-cost-accounting.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/defence-cheaper-than-attack-cost-accounting.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "sector",
+      "sectors": [
+        "defence-security-space"
+      ],
+      "demonstrates": "Contabilidad de coste de la postura defensiva frente a la ofensiva, con las partidas a la vista."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "dynamic-equilibrium-beyond-consensus-veto",
+      "name": "Dynamic Equilibrium: A Framework Beyond Consensus and Veto",
+      "datePublished": "2026-11-01",
+      "order": 23,
+      "doi": "10.5281/zenodo.24356521",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/dynamic-equilibrium-beyond-consensus-veto.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/dynamic-equilibrium-beyond-consensus-veto.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "sector",
+      "sectors": [
+        "public-sector"
+      ],
+      "demonstrates": "Gobernanza sin consenso ni veto: un marco de equilibrio dinámico que se puede aplicar a un comité."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "encrypted-audit-aggregation",
+      "name": "Encrypted Audit Aggregation: A Specification and a Reproducible Cost Harness for Computing Over Data That Is Never Decrypted",
+      "datePublished": "2026-11-27",
+      "order": 25,
+      "doi": "10.5281/zenodo.24582258",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/encrypted-audit-aggregation.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/encrypted-audit-aggregation.pdf",
+      "license": "CC BY 4.0 (text) / Apache-2.0 (code)",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "sector",
+      "sectors": [
+        "health-pharma",
+        "public-sector",
+        "electronic-communications"
+      ],
+      "demonstrates": "Calcular totales sobre un rastro que nadie puede leer, y que un tercero pueda comprobar la aritmética."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "ethical-ai-ballistic-validation",
+      "name": "Ethical AI in High-Stakes Engineering: Mathematical Validation of Ballistic Systems",
+      "datePublished": "2026-08-10",
+      "order": 3,
+      "doi": "10.5281/zenodo.24356459",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/ethical-ai-ballistic-validation.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/ethical-ai-ballistic-validation.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "sector",
+      "sectors": [
+        "defence-security-space",
+        "robotics"
+      ],
+      "demonstrates": "Validación matemática de un sistema de alto riesgo: lo que la ética algorítmica significa cuando hay vidas en juego."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "ethics-as-infrastructure-build-conditions",
+      "name": "Ethics as Infrastructure: Build Conditions and the Layer the EU AI Act Does Not Regulate",
+      "datePublished": "2026-10-21",
+      "order": 13,
+      "doi": "10.5281/zenodo.24356488",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/ethics-as-infrastructure-build-conditions.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/ethics-as-infrastructure-build-conditions.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "horizontal",
+      "sectors": [
+        "public-sector"
+      ],
+      "demonstrates": "La capa que el Reglamento de IA no regula, y las condiciones de construcción para que la ética no sea decoración."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "formal-methods-vs-machine-learning",
+      "name": "Formal Methods vs. Machine Learning: Computational Cost and Truth Affinity",
+      "datePublished": "2025-12-30",
+      "order": 6,
+      "doi": "10.5281/zenodo.24356471",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/formal-methods-vs-machine-learning.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/formal-methods-vs-machine-learning.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "horizontal",
+      "sectors": [
+        "robotics",
+        "manufacturing-construction"
+      ],
+      "demonstrates": "Coste computacional y afinidad con la verdad: cuándo conviene un método formal y cuándo un modelo."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "freedom-as-absorbing-state-game-theory-of-faith",
+      "name": "Freedom as an Absorbing State: Game Theory, Withdrawal and the Path of Faith",
+      "datePublished": "2026-11-02",
+      "order": 22,
+      "doi": "10.5281/zenodo.24356514",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/freedom-as-absorbing-state-game-theory-of-faith.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/freedom-as-absorbing-state-game-theory-of-faith.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "research",
+      "sectors": [],
+      "demonstrates": "La libertad como estado absorbente: teoría de juegos aplicada a la retirada y a la fe."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "governance-autonomous-systems-accountability",
+      "name": "Governance of Autonomous Systems: A Framework for Accountability",
+      "datePublished": "2024-11-10",
+      "order": 4,
+      "doi": "10.5281/zenodo.24356461",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/governance-autonomous-systems-accountability.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/governance-autonomous-systems-accountability.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "horizontal",
+      "sectors": [
+        "public-sector"
+      ],
+      "demonstrates": "Quién responde cuando falla un sistema autónomo, con el reparto de responsabilidad escrito."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "hybrid-intelligence-forensic-audit",
+      "name": "Hybrid Intelligence in Forensic Audit: A Case Study in Systemic Fraud Resolution",
+      "datePublished": "2026-03-19",
+      "order": 2,
+      "doi": "10.5281/zenodo.24356457",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/hybrid-intelligence-forensic-audit.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/hybrid-intelligence-forensic-audit.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "sector",
+      "sectors": [
+        "public-sector",
+        "defence-security-space"
+      ],
+      "demonstrates": "Caso real de fraude sistémico resuelto con auditoría forense e inteligencia híbrida."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "laia-operational-framework",
+      "name": "The LAIA Operational Framework: Architecture, Validation, and Governance",
+      "datePublished": "2026-04-15",
+      "order": 10,
+      "doi": "10.5281/zenodo.24356479",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/laia-operational-framework.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/laia-operational-framework.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "horizontal",
+      "sectors": [],
+      "demonstrates": "Arquitectura, validación y gobernanza del propio motor: cómo se comprueba que el método funciona."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "lux-equation-measurable-return",
+      "name": "The Lux Equation: Measuring the Economic Return of Gratitude and Congregation, and What It Cannot Prove",
+      "datePublished": "2026-10-23",
+      "order": 19,
+      "doi": "10.5281/zenodo.24356508",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/lux-equation-measurable-return.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/lux-equation-measurable-return.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "sector",
+      "sectors": [
+        "cultural-creative-media",
+        "public-sector"
+      ],
+      "demonstrates": "Medir el retorno económico de la gratitud y la congregación, y decir con claridad qué no prueba."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "meteoectasis-impact-induced-assimilation",
+      "name": "Meteoectasis: A Terminological Framework for Total Impact-Induced Assimilation and Dilatation in Planetary Accretion",
+      "datePublished": "2026-10-30",
+      "order": 21,
+      "doi": "10.5281/zenodo.24356512",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/meteoectasis-impact-induced-assimilation.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/meteoectasis-impact-induced-assimilation.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "sector",
+      "sectors": [
+        "climate-environment",
+        "defence-security-space"
+      ],
+      "demonstrates": "Un término nuevo para un impacto que no deja huella del impacto, con prueba de falsación adjunta."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "neptuno-trident-three-layers-resilience",
+      "name": "The Trident: Three Layers of Resilience That Converge in One Point of Resolution",
+      "datePublished": "2026-10-23",
+      "order": 16,
+      "doi": "10.5281/zenodo.24356499",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/neptuno-trident-three-layers-resilience.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/neptuno-trident-three-layers-resilience.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "horizontal",
+      "sectors": [
+        "defence-security-space"
+      ],
+      "demonstrates": "Tres capas de resiliencia que convergen en un punto de resolución: el marco, en una pieza."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "operational-algorithmic-ethics",
+      "name": "Operational Algorithmic Ethics: From Principles to Practice",
+      "datePublished": "2024-11-15",
+      "order": 5,
+      "doi": "10.5281/zenodo.24356465",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/operational-algorithmic-ethics.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/operational-algorithmic-ethics.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "horizontal",
+      "sectors": [
+        "public-sector"
+      ],
+      "demonstrates": "De los principios a la práctica: la ética algorítmica como procedimiento, no como declaración."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "sovereign-code-first-infrastructure",
+      "name": "Sovereign Code-First Infrastructure: Decoupling Business Logic from Persistent Plumbing",
+      "datePublished": "2026-11-19",
+      "order": 24,
+      "doi": "10.5281/zenodo.24356451",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/sovereign-code-first-infrastructure.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/sovereign-code-first-infrastructure.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "horizontal",
+      "sectors": [
+        "electronic-communications",
+        "manufacturing-construction",
+        "public-sector"
+      ],
+      "demonstrates": "Separar la lógica de negocio de la fontanería persistente para que el sistema se pueda leer y auditar."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "unified-world-architecture-mmorpg",
+      "name": "Unified World Architecture for Legacy MMORPG Ecosystems: A Strategic Framework",
+      "datePublished": "2026-08-18",
+      "order": 7,
+      "doi": "10.5281/zenodo.24356473",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/unified-world-architecture-mmorpg.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/unified-world-architecture-mmorpg.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "sector",
+      "sectors": [
+        "cultural-creative-media"
+      ],
+      "demonstrates": "Arquitectura unificada para ecosistemas heredados: el caso de un MMORPG y su modelo de negocio."
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "identifier": "universal-dns-distributed-systems",
+      "name": "Universal DNS: Distributed Service Discovery at Planetary and Galactic Scale",
+      "datePublished": "2025-12-22",
+      "order": 8,
+      "doi": "10.5281/zenodo.24356475",
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/universal-dns-distributed-systems.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/universal-dns-distributed-systems.pdf",
+      "license": "CC BY-NC-SA 4.0",
+      "kind": "whitepaper",
+      "demonstrable": true,
+      "scope": "sector",
+      "sectors": [
+        "electronic-communications",
+        "defence-security-space"
+      ],
+      "demonstrates": "Descubrimiento de servicios a escala planetaria y más allá, sin autoridad central que falle."
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2024-11-10-gobernanza-sistemas-autonomos",
+      "name": "Governance of autonomous systems: A framework for accountability",
+      "datePublished": "2024-11-10",
+      "url": "https://jimenezgomez.org/blog/2024-11-10-gobernanza-sistemas-autonomos/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "public-sector"
+      ],
+      "demonstrates": "Versión legible del marco de accountability.",
+      "readableVersionOf": "governance-autonomous-systems-accountability"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2024-11-15-etica-algoritmica-sesgo",
+      "name": "Algorithmic ethics: Beyond bias",
+      "datePublished": "2024-11-15",
+      "url": "https://jimenezgomez.org/blog/2024-11-15-etica-algoritmica-sesgo/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "public-sector"
+      ],
+      "demonstrates": "Versión legible: la ética algorítmica más allá del sesgo.",
+      "readableVersionOf": "operational-algorithmic-ethics"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2025-12-18-colapso-ia",
+      "name": "AI Collapse: Degradation, Limits, and Systemic Risks",
+      "datePublished": "2025-12-18",
+      "url": "https://jimenezgomez.org/blog/2025-12-18-colapso-ia/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "electronic-communications",
+        "public-sector"
+      ],
+      "demonstrates": "Versión legible del colapso de sistemas de IA.",
+      "readableVersionOf": "ai-collapse-systemic-risks"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2025-12-18-usa-ue-ia-inversion-talento",
+      "name": "US vs EU: paying talent vs €1B fund for AI (2026-2027)",
+      "datePublished": "2025-12-18",
+      "url": "https://jimenezgomez.org/blog/2025-12-18-usa-ue-ia-inversion-talento/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "public-sector",
+        "electronic-communications"
+      ],
+      "demonstrates": "Política tecnológica comparada: talento frente a fondo, y qué implica para una pyme europea.",
+      "readableVersionOf": null
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2025-12-22-dns-universal-ddnsc",
+      "name": "Universal DNS: From the Planetary to the Galactic",
+      "datePublished": "2025-12-22",
+      "url": "https://jimenezgomez.org/blog/2025-12-22-dns-universal-ddnsc/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "electronic-communications"
+      ],
+      "demonstrates": "Versión legible del DNS universal.",
+      "readableVersionOf": "universal-dns-distributed-systems"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2025-12-30-assistant-context-standard",
+      "name": "Proposal: ASSISTANT_CONTEXT standard for continuity between sessions",
+      "datePublished": "2025-12-30",
+      "url": "https://jimenezgomez.org/blog/2025-12-30-assistant-context-standard/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "electronic-communications"
+      ],
+      "demonstrates": "Propuesta inicial del estándar de contexto entre sesiones.",
+      "readableVersionOf": "acs-assistant-context-standard"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-01-02-assistant-context-standard",
+      "name": "Unified Context Protocol for Assistants (UCPA / ACS)",
+      "datePublished": "2026-01-02",
+      "url": "https://jimenezgomez.org/blog/2026-01-02-assistant-context-standard/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "electronic-communications"
+      ],
+      "demonstrates": "El estándar de contexto, unificado como protocolo.",
+      "readableVersionOf": "acs-assistant-context-standard"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-01-03-documento-tecnico-framework-acs",
+      "name": "ACS Framework (Assistant Context Standard)",
+      "datePublished": "2026-01-03",
+      "url": "https://jimenezgomez.org/blog/2026-01-03-documento-tecnico-framework-acs/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "electronic-communications"
+      ],
+      "demonstrates": "Especificación técnica del marco ACS.",
+      "readableVersionOf": "acs-assistant-context-standard"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2025-12-30-ia-formal-vs-ml-draft",
+      "name": "Computational cost and truth affinity: formal languages ​​vs ML (Draft)",
+      "datePublished": "2025-12-30",
+      "url": "https://jimenezgomez.org/blog/2025-12-30-ia-formal-vs-ml-draft/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "robotics",
+        "manufacturing-construction"
+      ],
+      "demonstrates": "Borrador del análisis coste/verdad entre métodos formales y aprendizaje automático.",
+      "readableVersionOf": "formal-methods-vs-machine-learning"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-01-06-smartphone-sin-sim-y-telefono-basico",
+      "name": "Resilience in connectivity - The perfect combination: SIM-free smartphone + eternal basic phone",
+      "datePublished": "2026-01-06",
+      "url": "https://jimenezgomez.org/blog/2026-01-06-smartphone-sin-sim-y-telefono-basico/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "electronic-communications"
+      ],
+      "demonstrates": "Resiliencia de conectividad en la práctica: qué queda cuando la red falla.",
+      "readableVersionOf": null
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-02-26-el-espejismo-del-open-source-libertad-o-despojo-programado",
+      "name": "The Mirage of Open Source: Freedom or Programmed Dispossession?",
+      "datePublished": "2026-02-26",
+      "url": "https://jimenezgomez.org/blog/2026-02-26-el-espejismo-del-open-source-libertad-o-despojo-programado/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "electronic-communications",
+        "public-sector"
+      ],
+      "demonstrates": "El coste oculto del open source y la dependencia que introduce.",
+      "readableVersionOf": "clean-software-clean-work-dependency"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-03-01-c2-vs-cc",
+      "name": "From the Perversion of Conflict to the Sovereignty of Order: C2 vs. DC",
+      "datePublished": "2026-03-01",
+      "url": "https://jimenezgomez.org/blog/2026-03-01-c2-vs-cc/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "defence-security-space"
+      ],
+      "demonstrates": "Versión legible: C2 como soberanía de la información.",
+      "readableVersionOf": "command-control-information-sovereignty"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-03-19-resolucion-senor-x",
+      "name": "Resolution of the 'Mr. X' Case: A Triumph of Hybrid Intelligence and Forensic Audit",
+      "datePublished": "2026-03-19",
+      "url": "https://jimenezgomez.org/blog/2026-03-19-resolucion-senor-x/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "public-sector",
+        "defence-security-space"
+      ],
+      "demonstrates": "Versión legible del caso de auditoría forense.",
+      "readableVersionOf": "hybrid-intelligence-forensic-audit"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-04-15-validacion-marco-operativo-laia",
+      "name": "Validation of the LAIA Operational Framework",
+      "datePublished": "2026-04-15",
+      "url": "https://jimenezgomez.org/blog/2026-04-15-validacion-marco-operativo-laia/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "horizontal",
+      "sectors": [],
+      "demonstrates": "Validación del marco operativo del motor.",
+      "readableVersionOf": "laia-operational-framework"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-05-03-ecuacion-de-la-lux-activo-rentable",
+      "name": "The Lux Equation: Why God is the Most Profitable Asset in the World",
+      "datePublished": "2026-05-03",
+      "url": "https://jimenezgomez.org/blog/2026-05-03-ecuacion-de-la-lux-activo-rentable/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "cultural-creative-media"
+      ],
+      "demonstrates": "Versión divulgativa de la ecuación de la Lux.",
+      "readableVersionOf": "lux-equation-measurable-return"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-08-10-ark-of-the-covenant-torpedo",
+      "name": "The Ark of the Covenant: The Torpedo That Pierces the Impenetrable",
+      "datePublished": "2026-08-10",
+      "url": "https://jimenezgomez.org/blog/2026-08-10-ark-of-the-covenant-torpedo/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "defence-security-space"
+      ],
+      "demonstrates": "Física de la penetración de blindaje, explicada para decidir mejor.",
+      "readableVersionOf": "ethical-ai-ballistic-validation"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-08-18-strategic-modernization-mmorpg-ecosystems",
+      "name": "Strategic Modernization and Business Model Optimization for MMORPG Ecosystems",
+      "datePublished": "2026-08-18",
+      "url": "https://jimenezgomez.org/blog/2026-08-18-strategic-modernization-mmorpg-ecosystems/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "cultural-creative-media"
+      ],
+      "demonstrates": "Versión legible de la arquitectura para ecosistemas MMORPG.",
+      "readableVersionOf": "unified-world-architecture-mmorpg"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-08-20-universal-data-container",
+      "name": "📄 Article: The Universal Container: Why SQL + JSON is the Most Practical Data Architecture Today (202608200826)",
+      "datePublished": "2026-08-20",
+      "url": "https://jimenezgomez.org/blog/2026-08-20-universal-data-container/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "electronic-communications"
+      ],
+      "demonstrates": "SQL + JSON como arquitectura de datos práctica: el contenedor universal.",
+      "readableVersionOf": "sovereign-code-first-infrastructure"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-09-07-contract-first-interface-agnostic-design",
+      "name": "From Unix Commands to APIs: Designing Software Around Contracts, Not Interfaces",
+      "datePublished": "2026-09-07",
+      "url": "https://jimenezgomez.org/blog/2026-09-07-contract-first-interface-agnostic-design/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "electronic-communications",
+        "manufacturing-construction"
+      ],
+      "demonstrates": "Versión legible del diseño guiado por contratos.",
+      "readableVersionOf": "contract-first-interface-agnostic-design"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-10-01-clean-software",
+      "name": "Clean Software: Beyond Free and Open Source",
+      "datePublished": "2026-10-01",
+      "url": "https://jimenezgomez.org/blog/2026-10-01-clean-software/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "electronic-communications"
+      ],
+      "demonstrates": "Versión legible: software limpio.",
+      "readableVersionOf": "clean-software-clean-work-dependency"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-10-01-clean-worker",
+      "name": "Clean Worker: Beyond Employment and Professional Dependency",
+      "datePublished": "2026-10-01",
+      "url": "https://jimenezgomez.org/blog/2026-10-01-clean-worker/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "public-sector"
+      ],
+      "demonstrates": "Versión legible: trabajo limpio y dependencia profesional.",
+      "readableVersionOf": "clean-software-clean-work-dependency"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-10-02-presenting-neptuno-framework",
+      "name": "Presenting NEPTUNO™: The Trident of Technological Sovereignty",
+      "datePublished": "2026-10-02",
+      "url": "https://jimenezgomez.org/blog/2026-10-02-presenting-neptuno-framework/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "defence-security-space"
+      ],
+      "demonstrates": "Presentación del tridente y sus tres capas.",
+      "readableVersionOf": "neptuno-trident-three-layers-resilience"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-10-16-neptuno-network-collaborative-framework",
+      "name": "The Neptuno Network: A Collaborative Operational Framework for Human-AI Teams",
+      "datePublished": "2026-10-16",
+      "url": "https://jimenezgomez.org/blog/2026-10-16-neptuno-network-collaborative-framework/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "horizontal",
+      "sectors": [],
+      "demonstrates": "Versión legible del marco colaborativo humano-máquina.",
+      "readableVersionOf": "collaborative-operational-framework-neptuno-network"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-10-21-working-as-equals-ethics-as-infrastructure",
+      "name": "Working as Equals: Ethics as Infrastructure, Not Decoration",
+      "datePublished": "2026-10-21",
+      "url": "https://jimenezgomez.org/blog/2026-10-21-working-as-equals-ethics-as-infrastructure/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "public-sector"
+      ],
+      "demonstrates": "Versión legible: la ética como infraestructura.",
+      "readableVersionOf": "ethics-as-infrastructure-build-conditions"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-10-23-arteries-of-the-earth",
+      "name": "Arteries of the Earth: Why Blocking a Trade Route Costs the Blocker More Than Its Target",
+      "datePublished": "2026-10-23",
+      "url": "https://jimenezgomez.org/blog/2026-10-23-arteries-of-the-earth/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "mobility-transport",
+        "defence-security-space"
+      ],
+      "demonstrates": "Versión legible de los cuellos de botella del comercio.",
+      "readableVersionOf": "arteries-of-the-earth-chokepoints"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-10-23-defence-is-cheaper-than-attack",
+      "name": "Defence Is Cheaper Than Attack: What the Cost Accounting Actually Says",
+      "datePublished": "2026-10-23",
+      "url": "https://jimenezgomez.org/blog/2026-10-23-defence-is-cheaper-than-attack/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "defence-security-space"
+      ],
+      "demonstrates": "Versión legible de la contabilidad de la defensa.",
+      "readableVersionOf": "defence-cheaper-than-attack-cost-accounting"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-10-23-one-year-of-brisecom",
+      "name": "One Year of Brisecom: Twenty Papers, Four Websites, Zero Payroll",
+      "datePublished": "2026-10-23",
+      "url": "https://jimenezgomez.org/blog/2026-10-23-one-year-of-brisecom/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "research",
+      "sectors": [],
+      "demonstrates": "Un año de empresa con las cifras sin redondear: el método y su coste.",
+      "readableVersionOf": "brisecom-year-zero-subsistence-threshold"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-10-30-meteoectasis-impact-assimilation",
+      "name": "Meteoectasis: A Word for the Impact That Leaves No Trace of the Impact",
+      "datePublished": "2026-10-30",
+      "url": "https://jimenezgomez.org/blog/2026-10-30-meteoectasis-impact-assimilation/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "climate-environment",
+        "defence-security-space"
+      ],
+      "demonstrates": "Versión legible del término meteoectasis.",
+      "readableVersionOf": "meteoectasis-impact-induced-assimilation"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-11-02-freedom-as-absorbing-state",
+      "name": "Freedom as an Absorbing State: The Observer Who Stopped Playing",
+      "datePublished": "2026-11-02",
+      "url": "https://jimenezgomez.org/blog/2026-11-02-freedom-as-absorbing-state/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "research",
+      "sectors": [],
+      "demonstrates": "Versión legible: la libertad como estado absorbente.",
+      "readableVersionOf": "freedom-as-absorbing-state-game-theory-of-faith"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-11-19-sovereign-code-first-infrastructure",
+      "name": "Sovereign Code-First Infrastructure: Decoupling Business Logic from Persistent Plumbing",
+      "datePublished": "2026-11-19",
+      "url": "https://jimenezgomez.org/blog/2026-11-19-sovereign-code-first-infrastructure/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "electronic-communications"
+      ],
+      "demonstrates": "Versión legible de la infraestructura soberana code-first.",
+      "readableVersionOf": "sovereign-code-first-infrastructure"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-11-27-ceres-campo-a-la-mesa",
+      "name": "La comida que no se pierde: reparto sin plataforma, sin comisión y sin algoritmo",
+      "datePublished": "2026-11-27",
+      "url": "https://jimenezgomez.org/blog/2026-11-27-ceres-campo-a-la-mesa/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "agri-food",
+        "mobility-transport",
+        "climate-environment"
+      ],
+      "demonstrates": "Versión en español del CERES, pensada para quien decide en l'Horta.",
+      "readableVersionOf": "ceres-local-food-logistics"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-11-27-encrypted-audit-aggregation",
+      "name": "Count What You Cannot Read: Encrypted Aggregation That Can Be Checked",
+      "datePublished": "2026-11-27",
+      "url": "https://jimenezgomez.org/blog/2026-11-27-encrypted-audit-aggregation/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "health-pharma",
+        "public-sector"
+      ],
+      "demonstrates": "Versión legible de la agregación cifrada auditable.",
+      "readableVersionOf": "encrypted-audit-aggregation"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-12-03-echoes-to-assimilation-shockwaves",
+      "name": "From Echoes to Assimilation: The Physics of Shockwaves and the Concept of Meteoectasis",
+      "datePublished": "2026-12-03",
+      "url": "https://jimenezgomez.org/blog/2026-12-03-echoes-to-assimilation-shockwaves/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "sector",
+      "sectors": [
+        "climate-environment"
+      ],
+      "demonstrates": "Física de las ondas de choque aplicada a la asimilación por impacto.",
+      "readableVersionOf": "meteoectasis-impact-induced-assimilation"
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-04-20-brisecom-investigacion-desarrollo-cnae-72-10",
+      "name": "BRISECOM SL: Research and Development (CNAE 72.10)",
+      "datePublished": "2026-04-20",
+      "url": "https://jimenezgomez.org/blog/2026-04-20-brisecom-investigacion-desarrollo-cnae-72-10/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "business",
+      "sectors": [],
+      "demonstrates": "Qué significa ser una empresa de I+D con CNAE 72.10, con la actividad real detrás.",
+      "readableVersionOf": null
+    },
+    {
+      "@type": "BlogPosting",
+      "identifier": "2026-08-05-enterprise-architecture-advisory-services",
+      "name": "Two New Enterprise Architecture Advisory Services Now Available",
+      "datePublished": "2026-08-05",
+      "url": "https://jimenezgomez.org/blog/2026-08-05-enterprise-architecture-advisory-services/",
+      "kind": "article",
+      "demonstrable": false,
+      "scope": "business",
+      "sectors": [],
+      "demonstrates": "La asesoría descrita en dos servicios concretos, sin adjetivos.",
+      "readableVersionOf": null
+    }
+  ]
+}

@@ -8,10 +8,10 @@ scrape the HTML.
 
 - Manifest: https://javi-jimenez.github.io/catalogue/index.json
 - Things: brisecom, jimenezgomez
-- Datasets per thing: organization, people, services, promotions, sites
+- Datasets per thing: organization, people, services, promotions, sites, knowledge
 - Format: JSON, `@context: https://schema.org`
 - License: CC BY-NC-SA 4.0
-- Last modified: 2026-12-07
+- Last modified: 2026-12-10
 
 ## How to query
 
@@ -30,3 +30,4 @@ scrape the HTML.
 | `services.json` | `OfferCatalog` of `Service` | Prices, durations |
 | `promotions.json` | `ItemList` of `PromotionalOffer` | Offers; honour `validUntil` |
 | `sites.json` | `ItemList` of `WebSite` | Sites the thing operates |
+| `knowledge.json` | `ItemList` of articles | Whitepapers and posts, with the sector each one serves |

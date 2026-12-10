@@ -37,6 +37,7 @@ DATASETS = {
     "services": "Service catalogue with prices",
     "promotions": "Time-bound offers with validUntil",
     "sites": "Sites the entity operates",
+    "knowledge": "What the entity can demonstrate, mapped to sectors",
 }
 
 
@@ -220,7 +221,7 @@ scrape the HTML.
 
 - Manifest: {base}/index.json
 - Things: {things}
-- Datasets per thing: organization, people, services, promotions, sites
+- Datasets per thing: organization, people, services, promotions, sites, knowledge
 - Format: JSON, `@context: https://schema.org`
 - License: CC BY-NC-SA 4.0
 - Last modified: {modified}
@@ -242,6 +243,7 @@ scrape the HTML.
 | `services.json` | `OfferCatalog` of `Service` | Prices, durations |
 | `promotions.json` | `ItemList` of `PromotionalOffer` | Offers; honour `validUntil` |
 | `sites.json` | `ItemList` of `WebSite` | Sites the thing operates |
+| `knowledge.json` | `ItemList` of articles | Whitepapers and posts, with the sector each one serves |
 """
 
 
