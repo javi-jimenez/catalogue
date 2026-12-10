@@ -76,7 +76,8 @@
       "support": 0,
       "articles": 1,
       "strength": "partial",
-      "note": "El vínculo es de método: la agregación cifrada sirve para datos clínicos que no se pueden exponer, pero no hay todavía un caso sanitario publicado.",
+      "note": "The link is one of method: verifiable encrypted aggregation suits clinical data that cannot be exposed, but no health case has been published yet.",
+      "noteEs": "El vínculo es de método: la agregación cifrada sirve para datos clínicos que no se pueden exponer, pero no hay todavía un caso sanitario publicado.",
       "whitepaperIds": [
         "encrypted-audit-aggregation"
       ],
@@ -90,6 +91,7 @@
       "articles": 2,
       "strength": "strong",
       "note": null,
+      "noteEs": null,
       "whitepaperIds": [
         "arteries-of-the-earth-chokepoints",
         "ceres-local-food-logistics"
@@ -103,7 +105,8 @@
       "support": 1,
       "articles": 1,
       "strength": "partial",
-      "note": "No hay un whitepaper de robótica. Hay la parte que la robótica necesita y casi nadie demuestra: validación formal del comportamiento. Se presenta como método aplicable, no como caso de robot.",
+      "note": "There is no robotics whitepaper. What exists is the part robotics needs and almost nobody demonstrates: formal validation of behaviour. It is offered as an applicable method, not as a robot case.",
+      "noteEs": "No hay un whitepaper de robótica. Hay la parte que la robótica necesita y casi nadie demuestra: validación formal del comportamiento. Se presenta como método aplicable, no como caso de robot.",
       "whitepaperIds": [
         "ethical-ai-ballistic-validation"
       ],
@@ -119,6 +122,7 @@
       "articles": 2,
       "strength": "method",
       "note": null,
+      "noteEs": null,
       "whitepaperIds": [],
       "supportIds": [
         "formal-methods-vs-machine-learning",
@@ -135,6 +139,7 @@
       "articles": 3,
       "strength": "strong",
       "note": null,
+      "noteEs": null,
       "whitepaperIds": [
         "ceres-local-food-logistics",
         "meteoectasis-impact-induced-assimilation"
@@ -148,7 +153,8 @@
       "support": 0,
       "articles": 0,
       "strength": "partial",
-      "note": "El vínculo es indirecto: el análisis de cuellos de botella trata flujos —también energéticos— pero no hay una pieza específica de red o de demanda. Es el sector más débil del mapa.",
+      "note": "The link is indirect: the chokepoint analysis deals with flows — energy among them — but there is no piece on the grid or on demand yet. This is the weakest sector in the map.",
+      "noteEs": "El vínculo es indirecto: el análisis de cuellos de botella trata flujos —también energéticos— pero no hay una pieza específica de red o de demanda. Es el sector más débil del mapa.",
       "whitepaperIds": [
         "arteries-of-the-earth-chokepoints"
       ],
@@ -162,6 +168,7 @@
       "articles": 1,
       "strength": "partial",
       "note": null,
+      "noteEs": null,
       "whitepaperIds": [
         "ceres-local-food-logistics"
       ],
@@ -175,6 +182,7 @@
       "articles": 7,
       "strength": "strong",
       "note": null,
+      "noteEs": null,
       "whitepaperIds": [
         "defence-cheaper-than-attack-cost-accounting",
         "arteries-of-the-earth-chokepoints",
@@ -197,6 +205,7 @@
       "articles": 12,
       "strength": "strong",
       "note": null,
+      "noteEs": null,
       "whitepaperIds": [
         "universal-dns-distributed-systems",
         "command-control-information-sovereignty",
@@ -217,7 +226,8 @@
       "support": 0,
       "articles": 2,
       "strength": "strong",
-      "note": "Cubre autoría, archivo y medición de audiencia, no producción de medios a escala.",
+      "note": "It covers authorship, archives and audience measurement, not media production at scale.",
+      "noteEs": "Cubre autoría, archivo y medición de audiencia, no producción de medios a escala.",
       "whitepaperIds": [
         "unified-world-architecture-mmorpg",
         "lux-equation-measurable-return"
@@ -232,6 +242,7 @@
       "articles": 9,
       "strength": "strong",
       "note": null,
+      "noteEs": null,
       "whitepaperIds": [
         "hybrid-intelligence-forensic-audit",
         "dynamic-equilibrium-beyond-consensus-veto",
@@ -293,7 +304,8 @@
         "electronic-communications",
         "public-sector"
       ],
-      "demonstrates": "Memoria persistente y trazable para asistentes: qué se guarda como axioma y qué como inferencia, y cómo se audita después."
+      "demonstrates": "Persistent, traceable memory for assistants: what is stored as an axiom, what as an inference, and how it is audited afterwards.",
+      "demonstratesEs": "Memoria persistente y trazable para asistentes: qué se guarda como axioma y qué como inferencia, y cómo se audita después."
     },
     {
       "@type": "ScholarlyArticle",
@@ -313,7 +325,8 @@
         "public-sector",
         "defence-security-space"
       ],
-      "demonstrates": "Dónde se rompe un sistema de IA al escalar: límites de datos, degradación y riesgo sistémico con nombre y medida."
+      "demonstrates": "Where an AI system breaks when it scales: data limits, degradation and systemic risk, named and measured.",
+      "demonstratesEs": "Dónde se rompe un sistema de IA al escalar: límites de datos, degradación y riesgo sistémico con nombre y medida."
     },
     {
       "@type": "ScholarlyArticle",
@@ -333,7 +346,8 @@
         "defence-security-space",
         "energy"
       ],
-      "demonstrates": "Un cuello de botella logístico se analiza como grafo: quién lo bloquea paga más que quien lo sufre."
+      "demonstrates": "A logistics chokepoint read as a graph: whoever blocks it pays more than whoever suffers it.",
+      "demonstratesEs": "Un cuello de botella logístico se analiza como grafo: quién lo bloquea paga más que quien lo sufre."
     },
     {
       "@type": "ScholarlyArticle",
@@ -349,7 +363,8 @@
       "demonstrable": true,
       "scope": "business",
       "sectors": [],
-      "demonstrates": "Cuánto cuesta de verdad mantener viva una empresa con ambiciones grandes, sin redondear."
+      "demonstrates": "What it actually costs to keep a company with large ambitions alive, with the figures left unrounded.",
+      "demonstratesEs": "Cuánto cuesta de verdad mantener viva una empresa con ambiciones grandes, sin redondear."
     },
     {
       "@type": "ScholarlyArticle",
@@ -369,7 +384,8 @@
         "mobility-transport",
         "climate-environment"
       ],
-      "demonstrates": "Reparto de excedente del campo sin plataforma, sin comisión y sin algoritmo: diseño de piloto y coste por entrega."
+      "demonstrates": "Surplus food from the field delivered without a platform, commission or algorithm: pilot design and cost per delivery.",
+      "demonstratesEs": "Reparto de excedente del campo sin plataforma, sin comisión y sin algoritmo: diseño de piloto y coste por entrega."
     },
     {
       "@type": "ScholarlyArticle",
@@ -389,7 +405,8 @@
         "manufacturing-construction",
         "public-sector"
       ],
-      "demonstrates": "La dependencia innecesaria es un solo problema en dos capas: el software y el trabajo."
+      "demonstrates": "Unnecessary dependency is one problem in two layers: the software and the work.",
+      "demonstratesEs": "La dependencia innecesaria es un solo problema en dos capas: el software y el trabajo."
     },
     {
       "@type": "ScholarlyArticle",
@@ -405,7 +422,8 @@
       "demonstrable": true,
       "scope": "horizontal",
       "sectors": [],
-      "demonstrates": "Cómo repartir trabajo entre humanos y máquinas sin que uno sustituya al otro: contrato, rol dual y reciprocidad."
+      "demonstrates": "How to split work between humans and machines without one replacing the other: contract, dual role and reciprocity.",
+      "demonstratesEs": "Cómo repartir trabajo entre humanos y máquinas sin que uno sustituya al otro: contrato, rol dual y reciprocidad."
     },
     {
       "@type": "ScholarlyArticle",
@@ -424,7 +442,8 @@
         "defence-security-space",
         "electronic-communications"
       ],
-      "demonstrates": "C2 no es un videojuego: es soberanía de la información, y se puede definir sin ambigüedad."
+      "demonstrates": "C2 is not a video game: it is information sovereignty, and it can be defined without ambiguity.",
+      "demonstratesEs": "C2 no es un videojuego: es soberanía de la información, y se puede definir sin ambigüedad."
     },
     {
       "@type": "ScholarlyArticle",
@@ -443,7 +462,8 @@
         "electronic-communications",
         "manufacturing-construction"
       ],
-      "demonstrates": "La operación, no la interfaz, es la unidad de arquitectura: se puede demostrar con contratos."
+      "demonstrates": "The operation, not the interface, is the unit of architecture — and it can be proven with contracts.",
+      "demonstratesEs": "La operación, no la interfaz, es la unidad de arquitectura: se puede demostrar con contratos."
     },
     {
       "@type": "ScholarlyArticle",
@@ -461,7 +481,8 @@
       "sectors": [
         "defence-security-space"
       ],
-      "demonstrates": "Contabilidad de coste de la postura defensiva frente a la ofensiva, con las partidas a la vista."
+      "demonstrates": "A cost accounting of the defensive posture against the offensive one, with every line item in view.",
+      "demonstratesEs": "Contabilidad de coste de la postura defensiva frente a la ofensiva, con las partidas a la vista."
     },
     {
       "@type": "ScholarlyArticle",
@@ -479,7 +500,8 @@
       "sectors": [
         "public-sector"
       ],
-      "demonstrates": "Gobernanza sin consenso ni veto: un marco de equilibrio dinámico que se puede aplicar a un comité."
+      "demonstrates": "Governance without consensus or veto: a dynamic-equilibrium framework a committee can actually run.",
+      "demonstratesEs": "Gobernanza sin consenso ni veto: un marco de equilibrio dinámico que se puede aplicar a un comité."
     },
     {
       "@type": "ScholarlyArticle",
@@ -499,7 +521,8 @@
         "public-sector",
         "electronic-communications"
       ],
-      "demonstrates": "Calcular totales sobre un rastro que nadie puede leer, y que un tercero pueda comprobar la aritmética."
+      "demonstrates": "Computing totals over a trail nobody may read, with arithmetic a third party can verify.",
+      "demonstratesEs": "Calcular totales sobre un rastro que nadie puede leer, y que un tercero pueda comprobar la aritmética."
     },
     {
       "@type": "ScholarlyArticle",
@@ -518,7 +541,8 @@
         "defence-security-space",
         "robotics"
       ],
-      "demonstrates": "Validación matemática de un sistema de alto riesgo: lo que la ética algorítmica significa cuando hay vidas en juego."
+      "demonstrates": "Mathematical validation of a high-stakes system: what algorithmic ethics means when lives are at stake.",
+      "demonstratesEs": "Validación matemática de un sistema de alto riesgo: lo que la ética algorítmica significa cuando hay vidas en juego."
     },
     {
       "@type": "ScholarlyArticle",
@@ -536,7 +560,8 @@
       "sectors": [
         "public-sector"
       ],
-      "demonstrates": "La capa que el Reglamento de IA no regula, y las condiciones de construcción para que la ética no sea decoración."
+      "demonstrates": "The layer the EU AI Act does not regulate, and the build conditions that stop ethics being decoration.",
+      "demonstratesEs": "La capa que el Reglamento de IA no regula, y las condiciones de construcción para que la ética no sea decoración."
     },
     {
       "@type": "ScholarlyArticle",
@@ -555,7 +580,8 @@
         "robotics",
         "manufacturing-construction"
       ],
-      "demonstrates": "Coste computacional y afinidad con la verdad: cuándo conviene un método formal y cuándo un modelo."
+      "demonstrates": "Computational cost and truth affinity: when a formal method beats a model, and the other way round.",
+      "demonstratesEs": "Coste computacional y afinidad con la verdad: cuándo conviene un método formal y cuándo un modelo."
     },
     {
       "@type": "ScholarlyArticle",
@@ -571,7 +597,8 @@
       "demonstrable": true,
       "scope": "research",
       "sectors": [],
-      "demonstrates": "La libertad como estado absorbente: teoría de juegos aplicada a la retirada y a la fe."
+      "demonstrates": "Freedom as an absorbing state: game theory applied to withdrawal and to faith.",
+      "demonstratesEs": "La libertad como estado absorbente: teoría de juegos aplicada a la retirada y a la fe."
     },
     {
       "@type": "ScholarlyArticle",
@@ -589,7 +616,8 @@
       "sectors": [
         "public-sector"
       ],
-      "demonstrates": "Quién responde cuando falla un sistema autónomo, con el reparto de responsabilidad escrito."
+      "demonstrates": "Who answers when an autonomous system fails, with responsibility written down.",
+      "demonstratesEs": "Quién responde cuando falla un sistema autónomo, con el reparto de responsabilidad escrito."
     },
     {
       "@type": "ScholarlyArticle",
@@ -608,7 +636,8 @@
         "public-sector",
         "defence-security-space"
       ],
-      "demonstrates": "Caso real de fraude sistémico resuelto con auditoría forense e inteligencia híbrida."
+      "demonstrates": "A real case of systemic fraud resolved with forensic audit and hybrid intelligence.",
+      "demonstratesEs": "Caso real de fraude sistémico resuelto con auditoría forense e inteligencia híbrida."
     },
     {
       "@type": "ScholarlyArticle",
@@ -624,7 +653,8 @@
       "demonstrable": true,
       "scope": "horizontal",
       "sectors": [],
-      "demonstrates": "Arquitectura, validación y gobernanza del propio motor: cómo se comprueba que el método funciona."
+      "demonstrates": "Architecture, validation and governance of the engine itself: how the method is shown to work.",
+      "demonstratesEs": "Arquitectura, validación y gobernanza del propio motor: cómo se comprueba que el método funciona."
     },
     {
       "@type": "ScholarlyArticle",
@@ -643,7 +673,8 @@
         "cultural-creative-media",
         "public-sector"
       ],
-      "demonstrates": "Medir el retorno económico de la gratitud y la congregación, y decir con claridad qué no prueba."
+      "demonstrates": "Measuring the economic return of gratitude and congregation, and stating plainly what it does not prove.",
+      "demonstratesEs": "Medir el retorno económico de la gratitud y la congregación, y decir con claridad qué no prueba."
     },
     {
       "@type": "ScholarlyArticle",
@@ -662,7 +693,8 @@
         "climate-environment",
         "defence-security-space"
       ],
-      "demonstrates": "Un término nuevo para un impacto que no deja huella del impacto, con prueba de falsación adjunta."
+      "demonstrates": "A new term for an impact that leaves no trace of the impact, with a falsification test attached.",
+      "demonstratesEs": "Un término nuevo para un impacto que no deja huella del impacto, con prueba de falsación adjunta."
     },
     {
       "@type": "ScholarlyArticle",
@@ -680,7 +712,8 @@
       "sectors": [
         "defence-security-space"
       ],
-      "demonstrates": "Tres capas de resiliencia que convergen en un punto de resolución: el marco, en una pieza."
+      "demonstrates": "Three layers of resilience that converge in a single point of resolution: the framework in one piece.",
+      "demonstratesEs": "Tres capas de resiliencia que convergen en un punto de resolución: el marco, en una pieza."
     },
     {
       "@type": "ScholarlyArticle",
@@ -698,7 +731,8 @@
       "sectors": [
         "public-sector"
       ],
-      "demonstrates": "De los principios a la práctica: la ética algorítmica como procedimiento, no como declaración."
+      "demonstrates": "From principles to practice: algorithmic ethics as procedure, not as a declaration.",
+      "demonstratesEs": "De los principios a la práctica: la ética algorítmica como procedimiento, no como declaración."
     },
     {
       "@type": "ScholarlyArticle",
@@ -718,7 +752,8 @@
         "manufacturing-construction",
         "public-sector"
       ],
-      "demonstrates": "Separar la lógica de negocio de la fontanería persistente para que el sistema se pueda leer y auditar."
+      "demonstrates": "Decoupling business logic from persistent plumbing so the system can be read and audited.",
+      "demonstratesEs": "Separar la lógica de negocio de la fontanería persistente para que el sistema se pueda leer y auditar."
     },
     {
       "@type": "ScholarlyArticle",
@@ -736,7 +771,8 @@
       "sectors": [
         "cultural-creative-media"
       ],
-      "demonstrates": "Arquitectura unificada para ecosistemas heredados: el caso de un MMORPG y su modelo de negocio."
+      "demonstrates": "A unified architecture for legacy ecosystems: the MMORPG case and its business model.",
+      "demonstratesEs": "Arquitectura unificada para ecosistemas heredados: el caso de un MMORPG y su modelo de negocio."
     },
     {
       "@type": "ScholarlyArticle",
@@ -755,7 +791,8 @@
         "electronic-communications",
         "defence-security-space"
       ],
-      "demonstrates": "Descubrimiento de servicios a escala planetaria y más allá, sin autoridad central que falle."
+      "demonstrates": "Service discovery at planetary scale and beyond, with no central authority to fail.",
+      "demonstratesEs": "Descubrimiento de servicios a escala planetaria y más allá, sin autoridad central que falle."
     },
     {
       "@type": "BlogPosting",
@@ -769,7 +806,8 @@
       "sectors": [
         "public-sector"
       ],
-      "demonstrates": "Versión legible del marco de accountability.",
+      "demonstrates": "Readable version of the accountability framework.",
+      "demonstratesEs": "Versión legible del marco de accountability.",
       "readableVersionOf": "governance-autonomous-systems-accountability"
     },
     {
@@ -784,7 +822,8 @@
       "sectors": [
         "public-sector"
       ],
-      "demonstrates": "Versión legible: la ética algorítmica más allá del sesgo.",
+      "demonstrates": "Readable version: algorithmic ethics beyond bias.",
+      "demonstratesEs": "Versión legible: la ética algorítmica más allá del sesgo.",
       "readableVersionOf": "operational-algorithmic-ethics"
     },
     {
@@ -800,7 +839,8 @@
         "electronic-communications",
         "public-sector"
       ],
-      "demonstrates": "Versión legible del colapso de sistemas de IA.",
+      "demonstrates": "Readable version of AI collapse.",
+      "demonstratesEs": "Versión legible del colapso de sistemas de IA.",
       "readableVersionOf": "ai-collapse-systemic-risks"
     },
     {
@@ -816,7 +856,8 @@
         "public-sector",
         "electronic-communications"
       ],
-      "demonstrates": "Política tecnológica comparada: talento frente a fondo, y qué implica para una pyme europea.",
+      "demonstrates": "Comparative technology policy: talent versus a fund, and what it means for a European SME.",
+      "demonstratesEs": "Política tecnológica comparada: talento frente a fondo, y qué implica para una pyme europea.",
       "readableVersionOf": null
     },
     {
@@ -831,7 +872,8 @@
       "sectors": [
         "electronic-communications"
       ],
-      "demonstrates": "Versión legible del DNS universal.",
+      "demonstrates": "Readable version of universal DNS.",
+      "demonstratesEs": "Versión legible del DNS universal.",
       "readableVersionOf": "universal-dns-distributed-systems"
     },
     {
@@ -846,7 +888,8 @@
       "sectors": [
         "electronic-communications"
       ],
-      "demonstrates": "Propuesta inicial del estándar de contexto entre sesiones.",
+      "demonstrates": "The first proposal of the cross-session context standard.",
+      "demonstratesEs": "Propuesta inicial del estándar de contexto entre sesiones.",
       "readableVersionOf": "acs-assistant-context-standard"
     },
     {
@@ -861,7 +904,8 @@
       "sectors": [
         "electronic-communications"
       ],
-      "demonstrates": "El estándar de contexto, unificado como protocolo.",
+      "demonstrates": "The context standard, unified as a protocol.",
+      "demonstratesEs": "El estándar de contexto, unificado como protocolo.",
       "readableVersionOf": "acs-assistant-context-standard"
     },
     {
@@ -876,7 +920,8 @@
       "sectors": [
         "electronic-communications"
       ],
-      "demonstrates": "Especificación técnica del marco ACS.",
+      "demonstrates": "Technical specification of the ACS framework.",
+      "demonstratesEs": "Especificación técnica del marco ACS.",
       "readableVersionOf": "acs-assistant-context-standard"
     },
     {
@@ -892,7 +937,8 @@
         "robotics",
         "manufacturing-construction"
       ],
-      "demonstrates": "Borrador del análisis coste/verdad entre métodos formales y aprendizaje automático.",
+      "demonstrates": "Draft of the cost-versus-truth analysis between formal methods and machine learning.",
+      "demonstratesEs": "Borrador del análisis coste/verdad entre métodos formales y aprendizaje automático.",
       "readableVersionOf": "formal-methods-vs-machine-learning"
     },
     {
@@ -907,7 +953,8 @@
       "sectors": [
         "electronic-communications"
       ],
-      "demonstrates": "Resiliencia de conectividad en la práctica: qué queda cuando la red falla.",
+      "demonstrates": "Connectivity resilience in practice: what is left when the network fails.",
+      "demonstratesEs": "Resiliencia de conectividad en la práctica: qué queda cuando la red falla.",
       "readableVersionOf": null
     },
     {
@@ -923,7 +970,8 @@
         "electronic-communications",
         "public-sector"
       ],
-      "demonstrates": "El coste oculto del open source y la dependencia que introduce.",
+      "demonstrates": "The hidden cost of open source and the dependency it introduces.",
+      "demonstratesEs": "El coste oculto del open source y la dependencia que introduce.",
       "readableVersionOf": "clean-software-clean-work-dependency"
     },
     {
@@ -938,7 +986,8 @@
       "sectors": [
         "defence-security-space"
       ],
-      "demonstrates": "Versión legible: C2 como soberanía de la información.",
+      "demonstrates": "Readable version: C2 as information sovereignty.",
+      "demonstratesEs": "Versión legible: C2 como soberanía de la información.",
       "readableVersionOf": "command-control-information-sovereignty"
     },
     {
@@ -954,7 +1003,8 @@
         "public-sector",
         "defence-security-space"
       ],
-      "demonstrates": "Versión legible del caso de auditoría forense.",
+      "demonstrates": "Readable version of the forensic audit case.",
+      "demonstratesEs": "Versión legible del caso de auditoría forense.",
       "readableVersionOf": "hybrid-intelligence-forensic-audit"
     },
     {
@@ -967,7 +1017,8 @@
       "demonstrable": false,
       "scope": "horizontal",
       "sectors": [],
-      "demonstrates": "Validación del marco operativo del motor.",
+      "demonstrates": "Validation of the engine's operational framework.",
+      "demonstratesEs": "Validación del marco operativo del motor.",
       "readableVersionOf": "laia-operational-framework"
     },
     {
@@ -982,7 +1033,8 @@
       "sectors": [
         "cultural-creative-media"
       ],
-      "demonstrates": "Versión divulgativa de la ecuación de la Lux.",
+      "demonstrates": "Plain-language version of the Lux equation.",
+      "demonstratesEs": "Versión divulgativa de la ecuación de la Lux.",
       "readableVersionOf": "lux-equation-measurable-return"
     },
     {
@@ -997,7 +1049,8 @@
       "sectors": [
         "defence-security-space"
       ],
-      "demonstrates": "Física de la penetración de blindaje, explicada para decidir mejor.",
+      "demonstrates": "The physics of armour penetration, explained so the decision gets better.",
+      "demonstratesEs": "Física de la penetración de blindaje, explicada para decidir mejor.",
       "readableVersionOf": "ethical-ai-ballistic-validation"
     },
     {
@@ -1012,7 +1065,8 @@
       "sectors": [
         "cultural-creative-media"
       ],
-      "demonstrates": "Versión legible de la arquitectura para ecosistemas MMORPG.",
+      "demonstrates": "Readable version of the MMORPG architecture.",
+      "demonstratesEs": "Versión legible de la arquitectura para ecosistemas MMORPG.",
       "readableVersionOf": "unified-world-architecture-mmorpg"
     },
     {
@@ -1027,7 +1081,8 @@
       "sectors": [
         "electronic-communications"
       ],
-      "demonstrates": "SQL + JSON como arquitectura de datos práctica: el contenedor universal.",
+      "demonstrates": "SQL + JSON as a practical data architecture: the universal container.",
+      "demonstratesEs": "SQL + JSON como arquitectura de datos práctica: el contenedor universal.",
       "readableVersionOf": "sovereign-code-first-infrastructure"
     },
     {
@@ -1043,7 +1098,8 @@
         "electronic-communications",
         "manufacturing-construction"
       ],
-      "demonstrates": "Versión legible del diseño guiado por contratos.",
+      "demonstrates": "Readable version of contract-first design.",
+      "demonstratesEs": "Versión legible del diseño guiado por contratos.",
       "readableVersionOf": "contract-first-interface-agnostic-design"
     },
     {
@@ -1058,7 +1114,8 @@
       "sectors": [
         "electronic-communications"
       ],
-      "demonstrates": "Versión legible: software limpio.",
+      "demonstrates": "Readable version: clean software.",
+      "demonstratesEs": "Versión legible: software limpio.",
       "readableVersionOf": "clean-software-clean-work-dependency"
     },
     {
@@ -1073,7 +1130,8 @@
       "sectors": [
         "public-sector"
       ],
-      "demonstrates": "Versión legible: trabajo limpio y dependencia profesional.",
+      "demonstrates": "Readable version: clean work and professional dependency.",
+      "demonstratesEs": "Versión legible: trabajo limpio y dependencia profesional.",
       "readableVersionOf": "clean-software-clean-work-dependency"
     },
     {
@@ -1088,7 +1146,8 @@
       "sectors": [
         "defence-security-space"
       ],
-      "demonstrates": "Presentación del tridente y sus tres capas.",
+      "demonstrates": "Presenting the trident and its three layers.",
+      "demonstratesEs": "Presentación del tridente y sus tres capas.",
       "readableVersionOf": "neptuno-trident-three-layers-resilience"
     },
     {
@@ -1101,7 +1160,8 @@
       "demonstrable": false,
       "scope": "horizontal",
       "sectors": [],
-      "demonstrates": "Versión legible del marco colaborativo humano-máquina.",
+      "demonstrates": "Readable version of the human-machine collaboration framework.",
+      "demonstratesEs": "Versión legible del marco colaborativo humano-máquina.",
       "readableVersionOf": "collaborative-operational-framework-neptuno-network"
     },
     {
@@ -1116,7 +1176,8 @@
       "sectors": [
         "public-sector"
       ],
-      "demonstrates": "Versión legible: la ética como infraestructura.",
+      "demonstrates": "Readable version: ethics as infrastructure.",
+      "demonstratesEs": "Versión legible: la ética como infraestructura.",
       "readableVersionOf": "ethics-as-infrastructure-build-conditions"
     },
     {
@@ -1132,7 +1193,8 @@
         "mobility-transport",
         "defence-security-space"
       ],
-      "demonstrates": "Versión legible de los cuellos de botella del comercio.",
+      "demonstrates": "Readable version of the trade chokepoints.",
+      "demonstratesEs": "Versión legible de los cuellos de botella del comercio.",
       "readableVersionOf": "arteries-of-the-earth-chokepoints"
     },
     {
@@ -1147,7 +1209,8 @@
       "sectors": [
         "defence-security-space"
       ],
-      "demonstrates": "Versión legible de la contabilidad de la defensa.",
+      "demonstrates": "Readable version of the defence cost accounting.",
+      "demonstratesEs": "Versión legible de la contabilidad de la defensa.",
       "readableVersionOf": "defence-cheaper-than-attack-cost-accounting"
     },
     {
@@ -1160,7 +1223,8 @@
       "demonstrable": false,
       "scope": "research",
       "sectors": [],
-      "demonstrates": "Un año de empresa con las cifras sin redondear: el método y su coste.",
+      "demonstrates": "One year of a company with the figures unrounded: the method and what it costs.",
+      "demonstratesEs": "Un año de empresa con las cifras sin redondear: el método y su coste.",
       "readableVersionOf": "brisecom-year-zero-subsistence-threshold"
     },
     {
@@ -1176,7 +1240,8 @@
         "climate-environment",
         "defence-security-space"
       ],
-      "demonstrates": "Versión legible del término meteoectasis.",
+      "demonstrates": "Readable version of the term meteoectasis.",
+      "demonstratesEs": "Versión legible del término meteoectasis.",
       "readableVersionOf": "meteoectasis-impact-induced-assimilation"
     },
     {
@@ -1189,7 +1254,8 @@
       "demonstrable": false,
       "scope": "research",
       "sectors": [],
-      "demonstrates": "Versión legible: la libertad como estado absorbente.",
+      "demonstrates": "Readable version: freedom as an absorbing state.",
+      "demonstratesEs": "Versión legible: la libertad como estado absorbente.",
       "readableVersionOf": "freedom-as-absorbing-state-game-theory-of-faith"
     },
     {
@@ -1204,7 +1270,8 @@
       "sectors": [
         "electronic-communications"
       ],
-      "demonstrates": "Versión legible de la infraestructura soberana code-first.",
+      "demonstrates": "Readable version of sovereign code-first infrastructure.",
+      "demonstratesEs": "Versión legible de la infraestructura soberana code-first.",
       "readableVersionOf": "sovereign-code-first-infrastructure"
     },
     {
@@ -1221,7 +1288,8 @@
         "mobility-transport",
         "climate-environment"
       ],
-      "demonstrates": "Versión en español del CERES, pensada para quien decide en l'Horta.",
+      "demonstrates": "Spanish version of CERES, written for the people deciding in l'Horta.",
+      "demonstratesEs": "Versión en español del CERES, pensada para quien decide en l'Horta.",
       "readableVersionOf": "ceres-local-food-logistics"
     },
     {
@@ -1237,7 +1305,8 @@
         "health-pharma",
         "public-sector"
       ],
-      "demonstrates": "Versión legible de la agregación cifrada auditable.",
+      "demonstrates": "Readable version of verifiable encrypted aggregation.",
+      "demonstratesEs": "Versión legible de la agregación cifrada auditable.",
       "readableVersionOf": "encrypted-audit-aggregation"
     },
     {
@@ -1252,7 +1321,8 @@
       "sectors": [
         "climate-environment"
       ],
-      "demonstrates": "Física de las ondas de choque aplicada a la asimilación por impacto.",
+      "demonstrates": "Shockwave physics applied to assimilation by impact.",
+      "demonstratesEs": "Física de las ondas de choque aplicada a la asimilación por impacto.",
       "readableVersionOf": "meteoectasis-impact-induced-assimilation"
     },
     {
@@ -1265,7 +1335,8 @@
       "demonstrable": false,
       "scope": "business",
       "sectors": [],
-      "demonstrates": "Qué significa ser una empresa de I+D con CNAE 72.10, con la actividad real detrás.",
+      "demonstrates": "What it means to be an R&D company under CNAE 72.10, with the real activity behind it.",
+      "demonstratesEs": "Qué significa ser una empresa de I+D con CNAE 72.10, con la actividad real detrás.",
       "readableVersionOf": null
     },
     {
@@ -1278,7 +1349,8 @@
       "demonstrable": false,
       "scope": "business",
       "sectors": [],
-      "demonstrates": "La asesoría descrita en dos servicios concretos, sin adjetivos.",
+      "demonstrates": "The advisory described as two concrete services, without adjectives.",
+      "demonstratesEs": "La asesoría descrita en dos servicios concretos, sin adjetivos.",
       "readableVersionOf": null
     }
   ]

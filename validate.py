@@ -141,6 +141,11 @@ def check_thing(slug: str, folder: Path) -> dict:
             vistos.add(ident)
             if not item.get("name"):
                 fail(f"{slug}/knowledge.json: '{ident}' sin name")
+            # El sitio publica en inglés; el documento interno va en español.
+            if not item.get("demonstrates"):
+                fail(f"{slug}/knowledge.json: '{ident}' sin descripción en inglés")
+            if not item.get("demonstratesEs"):
+                fail(f"{slug}/knowledge.json: '{ident}' sin descripción en español")
             if item.get("kind") not in {"whitepaper", "article"}:
                 fail(f"{slug}/knowledge.json: '{ident}' con kind raro")
             if item.get("kind") == "whitepaper" and not item.get("doi"):
