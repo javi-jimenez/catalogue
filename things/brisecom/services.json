@@ -5,7 +5,7 @@
   "name": "BRISECOM — Solution Map",
   "description": "The first hour is always free. If the problem is not solved there, it is bought as one 4-hour block.",
   "url": "https://brisecom.org/services",
-  "version": "1.1",
+  "version": "1.2",
   "dateModified": "2026-12-11",
   "currency": "EUR",
   "provider": {
@@ -163,7 +163,7 @@
       "display": {
         "orderLabel": "2",
         "durationLabel": "3 × 8 h",
-        "priceLabel": "1,440 €",
+        "priceLabel": "1.440 €",
         "priceNote": null,
         "promoLabel": "720 €"
       }
@@ -209,7 +209,7 @@
       "display": {
         "orderLabel": "3",
         "durationLabel": "3 × 8 h",
-        "priceLabel": "1,440 €",
+        "priceLabel": "1.440 €",
         "priceNote": null,
         "promoLabel": "720 €"
       }
@@ -254,14 +254,14 @@
           "priceCurrency": "EUR",
           "unitText": "per area"
         },
-        "description": "1,440 € the three"
+        "description": "1.440 € the three"
       },
       "estimatedDuration": "PT8H",
       "display": {
         "orderLabel": "4–6",
         "durationLabel": "8 h each",
         "priceLabel": "480 €/area",
-        "priceNote": "1,440 € the three",
+        "priceNote": "1.440 € the three",
         "promoLabel": "240 €/area",
         "promoNote": "720 € the three"
       }
@@ -306,14 +306,14 @@
           "priceCurrency": "EUR",
           "unitText": "per piece"
         },
-        "description": "1,440 € CORE + FIT + SCALE-UP"
+        "description": "1.440 € CORE + FIT + SCALE-UP"
       },
       "estimatedDuration": "PT8H",
       "display": {
         "orderLabel": "7–9",
         "durationLabel": "8 h each",
         "priceLabel": "480 €/piece",
-        "priceNote": "1,440 € CORE + FIT + SCALE-UP",
+        "priceNote": "1.440 € CORE + FIT + SCALE-UP",
         "promoLabel": "240 €/piece",
         "promoNote": "720 € CORE + FIT + SCALE-UP"
       }
