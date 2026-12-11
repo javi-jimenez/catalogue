@@ -3,11 +3,11 @@
   "@type": "ItemList",
   "@id": "https://brisecom.org/#knowledge",
   "name": "BRISECOM knowledge map",
-  "description": "What BRISECOM can demonstrate, mapped to the eleven doors of /services/#sectors-title. Whitepapers are primary evidence (DOI, PDF, seal); articles explain them. A sector with no whitepaper is marked as a gap, not filled with adjectives.",
+  "description": "What BRISECOM can demonstrate, mapped to the eleven doors of /method/#sectors-title. Whitepapers are primary evidence (DOI, PDF, seal); articles explain them. A sector with no whitepaper is marked as a gap, not filled with adjectives.",
   "version": "1.0",
   "dateModified": "2026-12-10",
   "source": {
-    "sectors": "https://brisecom.org/services/#sectors-title",
+    "sectors": "https://brisecom.org/method/#sectors-title",
     "whitepapers": "https://github.com/javi-jimenez/laia/tree/main/whitepapers",
     "articles": "https://jimenezgomez.org/blog/"
   },
