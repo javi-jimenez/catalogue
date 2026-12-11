@@ -5,8 +5,8 @@
   "name": "BRISECOM — Solution Map",
   "description": "The first hour is always free. If the problem is not solved there, it is bought as one 4-hour block.",
   "url": "https://brisecom.org/services",
-  "version": "1.0",
-  "dateModified": "2026-11-19",
+  "version": "1.1",
+  "dateModified": "2026-12-11",
   "currency": "EUR",
   "provider": {
     "@type": "Organization",
@@ -118,7 +118,8 @@
         "orderLabel": "1",
         "durationLabel": "4 h",
         "priceLabel": "240 €",
-        "priceNote": "60 €/hour"
+        "priceNote": "60 €/hour",
+        "promoLabel": "120 €"
       }
     },
     {
@@ -163,7 +164,8 @@
         "orderLabel": "2",
         "durationLabel": "3 × 8 h",
         "priceLabel": "1,440 €",
-        "priceNote": null
+        "priceNote": null,
+        "promoLabel": "720 €"
       }
     },
     {
@@ -208,7 +210,8 @@
         "orderLabel": "3",
         "durationLabel": "3 × 8 h",
         "priceLabel": "1,440 €",
-        "priceNote": null
+        "priceNote": null,
+        "promoLabel": "720 €"
       }
     },
     {
@@ -258,7 +261,9 @@
         "orderLabel": "4–6",
         "durationLabel": "8 h each",
         "priceLabel": "480 €/area",
-        "priceNote": "1,440 € the three"
+        "priceNote": "1,440 € the three",
+        "promoLabel": "240 €/area",
+        "promoNote": "720 € the three"
       }
     },
     {
@@ -308,7 +313,9 @@
         "orderLabel": "7–9",
         "durationLabel": "8 h each",
         "priceLabel": "480 €/piece",
-        "priceNote": "1,440 € CORE + FIT + SCALE-UP"
+        "priceNote": "1,440 € CORE + FIT + SCALE-UP",
+        "promoLabel": "240 €/piece",
+        "promoNote": "720 € CORE + FIT + SCALE-UP"
       }
     },
     {
@@ -353,7 +360,9 @@
         "orderLabel": "10",
         "durationLabel": "1 h / month",
         "priceLabel": "60 €/month",
-        "priceNote": "written report +60 €"
+        "priceNote": "written report +60 €",
+        "promoLabel": "30 €/month",
+        "promoNote": "written report +30 €"
       }
     }
   ]

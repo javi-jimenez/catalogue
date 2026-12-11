@@ -4,7 +4,7 @@
   "name": "BRISECOM promotions",
   "description": "Time-bound offers. The most volatile dataset: every entry carries validUntil and the page it belongs to.",
   "version": "1.0",
-  "dateModified": "2026-11-19",
+  "dateModified": "2026-12-11",
   "itemListElement": [
     {
       "@type": "PromotionalOffer",
@@ -30,9 +30,12 @@
       "@type": "PromotionalOffer",
       "identifier": "launch-50",
       "name": "Launch offer: 50% off",
-      "description": "50% off for the first contract of each new client only. Paid in advance.",
+      "description": "50% off for the first contract of each new client only. Paid in advance. Applies to the Solution Map base and to the à la carte menu.",
       "category": "launch",
-      "appliesTo": "https://brisecom.org/carta/",
+      "appliesTo": [
+        "https://brisecom.org/services",
+        "https://brisecom.org/carta/"
+      ],
       "discount": {
         "@type": "QuantitativeValue",
         "value": 50,
@@ -44,7 +47,7 @@
       "@type": "PromotionalOffer",
       "identifier": "diagnostic-express",
       "name": "Diagnostic EXPRESS",
-      "description": "Eight hours that identify risks, problems, critical points and priorities, with a written report.",
+      "description": "Eight hours that identify risks, problems, critical points and priorities, with a written report. Reference price at 60 €/hour; the launch offer, when active, applies on top of it.",
       "category": "package",
       "appliesTo": "https://brisecom.org/services",
       "offers": {
